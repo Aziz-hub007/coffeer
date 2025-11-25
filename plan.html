@@ -1,0 +1,288 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+
+  <title>Frontend Mentor | Coffeeroasters subscription site</title>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <a href="index.html"><img class="header_img" src="assets/shared/desktop/logo.svg" alt="coffeeroasters" /></a>
+      <ul id="mob_menu" class="tablet_menu desktop_menu">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+        <li><a href="plan.html">CREATE YOUR PLAN </a></li>
+      </ul>
+      <div onclick="buttonHam()" class="mobi"><i class="fa fa-car" style="font-size:60px;color:red;"></i></div>
+
+      <a class="mobile_btn" href="#">
+        <img
+          id="toggleBtn"
+          src="assets/shared/mobile/icon-hamburger.svg"
+          alt="open mobile menu bars"
+        />
+      </a>
+      <div class="mobile_menu close">
+        <ul class="mobile_nav_list">
+          <li class="mobile_nav_item one"><a class="mobile_nav_link" href="index.html">Home</a></li>
+          <li class="mobile_nav_item">
+            <a class="mobile_nav_link" href="about.html">About Us</a>
+          </li>
+          <li class="mobile_nav_item">
+            <a class="mobile_nav_link" href="plan.html">Create Your Plan </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <section class="other_hero_section plan_section">
+    <div class="plan_hero_img"></div>
+
+    <div class="hero_title">
+      <h2 class="other_hero_title">Create plan</h2>
+      <p>Build a subscription plan that best fits your needs. We offer an assortment of the best 
+        artisan coffees from around the globe delivered fresh to your door.
+      </p>
+    </div>
+  </section>
+
+  <section class="plan_coffeeroasters_operation">
+    <div class="coffeeroasters_operation_division plan_division">
+      <div class="plan_coffeeroasters_operation_oval">
+        <div class="plan_coffeeroasters_operation_semi"></div>
+      </div>
+      <div class="plan_coffeeroasters_operation_line"></div>
+      <div class="plan_coffeeroasters_operation_oval semi_line">
+        <div class="plan_coffeeroasters_operation_semiline"></div>
+      </div>
+      <div class="plan_coffeeroasters_operation_line"></div>
+      <div class="plan_coffeeroasters_operation_oval">
+        <div class="plan_coffeeroasters_operation_semi_right"></div>
+      </div>
+    </div>
+    <section class="plan_coffeeroasters_operation_process">
+      <div class="plan_coffeeroasters_operation_process_type">
+        <h2>01</h2>
+        <h3>Pick your coffee</h3>
+        <p> Select from our evolving range of artisan coffees. Our beans are ethically 
+          sourced and we pay fair prices for them. There are new coffees in all profiles 
+          every month for you to try out.
+        </p>
+      </div>
+      <div class="plan_coffeeroasters_operation_process_type">
+        <h2>02</h2>
+        <h3>Choose the frequency</h3>
+        <p> Customize your order frequency, quantity, even your roast style and grind type. 
+          Pause, skip or cancel your subscription with no commitment through our online portal.
+        </p>
+      </div>
+      <div class="plan_coffeeroasters_operation_process_type">
+        <h2>03</h2>
+        <h3> Receive and enjoy!</h3>
+        <p> Receive and enjoy!
+          We ship your package within 48 hours, freshly roasted. Sit back and enjoy award-winning 
+          world-class coffees curated to provide a distinct tasting experience.
+        </p>
+      </div>
+
+    </section>
+  </section>
+
+  <section class="coffee_selection">
+    <section class="coffee_selection_type">
+      <h4 class="type type1"><span class="pref_span">01</span> Preferences</h4>
+      <hr />
+      <h4 class="type type2"><span>02</span> Bean Type</h4>
+      <hr />
+      <h4 class="type type3"><span>03</span> Quantity</h4>
+      <hr />
+      <h4 class="type type4 grind_op"><span>04</span> Grind Option</h4>
+      <hr />
+      <h4 class="type type5"><span>05</span> Deliveries</h4>
+      <hr />
+    </section>
+
+    <section class="coffee_selection_options">
+      <div class="coffee_selection_questions">
+        <div id="pref" class="accordion">
+          <h3 class="question">How do you drink your coffee?</h3>
+        </div>
+        <div class="coffee_type accordion_data">
+          <div class="coffee_type_options preference">
+            <p class="head">Capsule</p>
+            <p class="description">Compatible with Nespresso systems and similar brewers</p>
+          </div>
+          <div class="coffee_type_options preference">
+            <p class="head">Filter</p>
+            <p class="description">For pour over or drip methods like Aeropress, Chemex, and V60</p>
+          </div>
+          <div class="coffee_type_options preference">
+            <p class="head">Espresso</p>
+            <p class="description">Dense and finely ground beans for an intense, flavorful experience</p>
+          </div>
+        </div>
+      </div>
+      <div class="coffee_selection_questions">
+        <div class="accordion">
+          <h3 class="question">What type of coffee?</h3>
+        </div>
+        <div class="coffee_type accordion_data">
+          <div class="coffee_type_options bean">
+            <p class="head">Single origin</p>
+            <p class="description">Distinct, high quality coffee from a specific family-owned farm</p>
+          </div>
+          <div class="coffee_type_options bean">
+            <p class="head">Decaf</p>
+            <p class="description">Just like regular coffee, except the caffeine has been removed</p>
+          </div>
+          <div class="coffee_type_options bean">
+            <p class="head">Blended</p>
+            <p class="description">Combination of two or three dark roasted beans of organic coffees</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="coffee_selection_questions">
+        <div class="accordion">
+          <h3 class="question">How much would you like?</h3>
+        </div>
+        <div class="coffee_type accordion_data">
+          <div class="coffee_type_options quantity">
+            <p class="head">250g</p>
+            <p class="description">Perfect for the solo drinker. Yields about 12 delicious cups.</p>
+          </div>
+          <div class="coffee_type_options quantity">
+            <p class="head">500g</p>
+            <p class="description">Perfect option for a couple. Yields about 40 delectable cups.</p>
+          </div>
+          <div class="coffee_type_options quantity">
+            <p class="head">1000g</p>
+            <p class="description">Perfect for offices and events. Yields about 90 delightful cups.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="coffee_selection_questions grind_op">
+        <div class="accordion grind_op grind_accord">
+          <h3 class="question grind_op">Want us to grind them?</h3>
+        </div>
+        <div id="grind_div" class="coffee_type accordion_data">
+          <div class="coffee_type_options grind">
+            <p class="head">Wholebean</p>
+            <p class="description">Best choice if you cherish the full sensory experience</p>
+          </div>
+          <div class="coffee_type_options grind">
+            <p class="head">Filter</p>
+            <p class="description">For drip or pour-over coffee methods such as V60 or Aeropress</p>
+          </div>
+          <div class="coffee_type_options grind">
+            <p class="head">Cafetiére</p>
+            <p class="description">Course ground beans specially suited for french press coffee</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="coffee_selection_questions">
+        <div class="accordion">
+          <h3 class="question"> How often should we deliver?</h3>
+        </div>
+        <div class="coffee_type accordion_data">
+          <div class="coffee_type_options deliver">
+            <p class="head">Every week</p>
+            <p class="description">$<span class="desc1">14.00</span> per shipment. Includes free first-class shipping.</p>
+          </div>
+          <div class="coffee_type_options deliver">
+            <p class="head">Every 2 weeks</p>
+            <p class="description">$<span class="desc2">17.25</span> per shipment. Includes free priority shipping.</p>
+          </div>
+          <div class="coffee_type_options deliver">
+            <p class="head">Every month</p>
+            <p class="description">$<span class="desc3">22.50</span> per shipment. Includes free priority shipping.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="order_summary">
+        <div class="order_summary_div">
+          <p class="order_summary_text">ORDER SUMMARY</p>
+          <div class="order_summary_info">
+            <h4 class="order_text">“I drink my coffee <span class="sentences"> </span> <span class="sentence"></span> <span id="answer1" class="answer">Capsules</span>, 
+              with a <span id="answer2" class="answer">________</span> type of bean. <span id="answer3" class="answer">________</span> <span id="answer4" class="answer">________</span>, 
+              sent to me <span id="answer5" class="answer">________</span>.”
+            </h4>
+          </div>
+        </div>
+      </div>
+    </section>
+  </section>
+  <section class="create_plan_plan">
+    <a onclick="calculateAmt" id="modalbtn" class="button plan_create">Create your plan!</a>
+  </section>
+
+
+  <section id="modal" class="modal_content">
+    <div class="modal_div">
+      <div class="modal_heading">
+        <h3>Order Summary</h3>
+      </div>
+      <div class="modal_order_summary">
+        <h4 class="modal_order_text">“I drink coffee <span id="modal1" class="answer">_____</span>, 
+          with a <span id="modal2" class="answer">_____</span> type of bean. <span id="modal3" class="answer">_____</span> ground ala <span id="modal4" class="answer">_____</span>, 
+          sent to me <span id="modal5" class="answer">_____</span>.”
+        </h4>
+      </div>
+      <p class="modal_correct_order">Is this correct? You can proceed to checkout or go back to plan selection if something 
+        is off. Subscription discount codes can also be redeemed at the checkout.</p>
+
+      <div class="full checkout">
+        <h3>$<span id="total_charge"></span>/mo</h3>
+        <a class="button" href="plan.html">Checkout</a>
+      </div>
+
+      <div class="mobile_checkout checkout">
+        <a class="button mobile_button" href="plan.html">Checkout $<span id="modal_total_charge"></span>/mo</a>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- End modal -->
+
+  <footer class="plan_footer">
+    <section class="footer_section">
+      <div class="footer_page_links">
+        <a href="index.html"><img class="footer_img" src="assets/shared/desktop/footer-logo.svg" alt="coffeeroasters" /></a>
+        <div class="footer_pages">
+          <ul>
+            <li><a class="footer_li" href="index.html">HOME</a></li>
+            <li><a class="footer_li" href="about.html">ABOUT US</a></li>
+            <li><a class="footer_li" href="plan.html">CREATE YOUR PLAN </a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer_social_links">
+        <div>
+          <a class="footer_social" href="https://facebook.com"><img src="assets/shared/desktop/icon-facebook.svg" alt="facebook" /></a>
+        </div>
+        <div>
+          <a class="footer_social" href="https://twitter.com"><img src="assets/shared/desktop/icon-twitter.svg" alt="twitter" /></a>
+        </div>
+        <div>
+          <a class="footer_social"  href="https://instagram.com"><img src="assets/shared/desktop/icon-instagram.svg" alt="instagram" /></a>
+        </div>
+      </div>
+    </section>
+  </footer>
+  <script src="index.js" type="text/javascript"></script>
+</body>
+
+</html>
